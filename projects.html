@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Projects and technical skills of Abit Kumar Ghosh.">
+<meta name="author" content="Abit Kumar Ghosh">
+<meta name="keywords" content="Abit Kumar Ghosh, photonics, plasmonics, surface plasmon resonance, photonic crystal fiber, metamaterials, physics-informed neural networks, renewable energy, GSTU, EEE">
+<meta property="og:title" content="Projects | Abit Kumar Ghosh">
+<meta property="og:description" content="Projects and technical skills of Abit Kumar Ghosh.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://abitghosh.github.io/projects.html">
+<meta name="theme-color" content="#263b53">
+<script>
+(function () {
+    var t = null;
+    try { t = localStorage.getItem("theme"); } catch (e) {}
+    if (!t) t = window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+    document.documentElement.setAttribute("data-theme", t);
+})();
+</script>
+<title>Projects | Abit Kumar Ghosh</title>
+<link rel="icon" href="files/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="files/favicon-32x32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="files/favicon-192x192.png">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<a class="skip-link" href="#content">Skip to content</a>
+
+<header class="site-header">
+    <div class="container">
+        <nav class="navbar" aria-label="Main navigation">
+            <a href="index.html" class="brand">Abit Kumar Ghosh</a>
+            <div class="nav-right">
+            <div class="nav-links desktop-nav">
+                <a href="index.html" class="nav-link">Home</a>
+                <a href="research.html" class="nav-link">Research</a>
+                <a href="publications.html" class="nav-link">Publications</a>
+                <a href="projects.html" class="nav-link active">Projects</a>
+                <a href="achievements.html" class="nav-link">Achievements</a>
+            </div>
+            <button type="button" class="theme-toggle" id="themeToggle" aria-label="Switch between light and dark mode" title="Switch theme">
+                <i class="fa-solid fa-moon icon-moon"></i><i class="fa-solid fa-sun icon-sun"></i>
+            </button>
+            <div class="mobile-menu-container">
+                <button type="button" class="mobile-menu-button" id="mobileMenuButton" aria-label="Open navigation menu" aria-expanded="false">
+                    <i class="fa-solid fa-bars"></i>
+                </button>
+                <div class="mobile-menu" id="mobileMenu">
+                    <a href="index.html" class="mobile-menu-link">Home</a>
+                    <a href="research.html" class="mobile-menu-link">Research</a>
+                    <a href="publications.html" class="mobile-menu-link">Publications</a>
+                    <a href="projects.html" class="mobile-menu-link active">Projects</a>
+                    <a href="achievements.html" class="mobile-menu-link">Achievements</a>
+                </div>
+            </div>
+            </div>
+        </nav>
+    </div>
+</header>
+
+<main>
+<div class="container">
+    <div class="main-layout">
+
+        <aside class="sidebar">
+            <div class="sidebar-inner">
+                <div class="profile-container">
+                    <!-- Put your photo at files/profile.jpg (square image works best). Initials show until then. -->
+                    <img src="files/profile.jpg" alt="Abit Kumar Ghosh" class="profile-image">
+                    <div class="profile-initials" aria-hidden="true">AKG</div>
+                </div>
+
+                <h1 class="profile-name">Abit Kumar Ghosh</h1>
+
+                <p class="profile-title">
+                    MSc/PhD Aspirant &middot; Researcher<br>
+                    Photonics &middot; Plasmonics &middot; Physics-Informed AI<br>
+                    B.Sc. in EEE, Gopalganj Science and Technology University
+                </p>
+
+                <p class="profile-meta">
+                    <i class="fa-solid fa-location-dot"></i>Dhaka, Bangladesh
+                </p>
+
+                <div class="social-links">
+                    <a href="mailto:abitghosh74@gmail.com" class="social-link" title="Email" aria-label="Email"><i class="fa-solid fa-envelope"></i></a>
+                    <a href="https://orcid.org/0009-0005-1436-2437" class="social-link" target="_blank" rel="noopener noreferrer" title="ORCID" aria-label="ORCID"><i class="fa-brands fa-orcid"></i></a>
+                    <a href="https://github.com/abitghosh" class="social-link" target="_blank" rel="noopener noreferrer" title="GitHub" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+                    <a href="https://www.linkedin.com/in/abitkumarghosh" class="social-link" target="_blank" rel="noopener noreferrer" title="LinkedIn" aria-label="LinkedIn"><i class="fa-brands fa-linkedin"></i></a>
+                    <!-- Add Google Scholar / ResearchGate here when ready, e.g.:
+                    <a href="https://scholar.google.com/citations?user=YOUR_ID" class="social-link" target="_blank" rel="noopener noreferrer" title="Google Scholar" aria-label="Google Scholar"><i class="fa-brands fa-google-scholar"></i></a>
+                    -->
+                </div>
+
+                <div class="cv-section">
+                    <a href="files/Abit_Kumar_Ghosh_CV.pdf" class="cv-button" target="_blank" rel="noopener">
+                        <i class="fa-solid fa-file-pdf"></i><span>DOWNLOAD CV</span>
+                    </a>
+                </div>
+            </div>
+        </aside>
+
+        <section class="content" id="content">
+
+            <section class="page-block">
+                <h2 class="section-title plain">PROJECTS</h2>
+                <div class="card-list">
+                    <div class="card">
+                        <div class="card-icon"><i class="fa-solid fa-robot"></i></div>
+                        <div class="card-body">
+                            <h3>Robotic Pick-and-Place Simulation using MuJoCo</h3>
+                            <div class="card-meta">Computational Robotics &middot; Physics-based Simulation</div>
+                            <p><strong>Objective:</strong> Simulate a pick-and-place task with a Franka Panda robotic arm.</p>
+                            <p><strong>Role:</strong> Developed the complete simulation using the MuJoCo physics engine, including
+                            scene modelling, arm control, and object manipulation.</p>
+                            <div class="card-tags"><span class="mini-tag">MuJoCo</span><span class="mini-tag">Python</span><span class="mini-tag">Franka Panda</span><span class="mini-tag">Robot Control</span></div>
+                        </div>
+                    </div>
+                    <div class="card">
+                        <div class="card-icon"><i class="fa-solid fa-route"></i></div>
+                        <div class="card-body">
+                            <h3>Line-Following Robot (LFR)</h3>
+                            <div class="card-meta">Embedded Systems &middot; Autonomous Navigation</div>
+                            <p><strong>Objective:</strong> Design and develop an autonomous line-following robot using IR sensors,
+                            motor drivers, and microcontroller-based control.</p>
+                            <p><strong>Role:</strong> Implemented real-time line detection, sensor calibration, and motor control
+                            for autonomous navigation.</p>
+                            <div class="card-tags"><span class="mini-tag">Microcontroller</span><span class="mini-tag">IR Sensors</span><span class="mini-tag">Motor Control</span><span class="mini-tag">C/C++</span></div>
+                        </div>
+                    </div>
+                    <div class="card">
+                        <div class="card-icon"><i class="fa-solid fa-lightbulb"></i></div>
+                        <div class="card-body">
+                            <h3>EduVeno &mdash; University Innovation Hub Programme</h3>
+                            <div class="card-meta">Team Leader &middot; UIHP Cohort 5, GSTU &middot; 2025</div>
+                            <p>Led the team that secured a <strong>BDT 25,000 pre-seed funding award</strong> through the
+                            University Innovation Hub Programme at GSTU.</p>
+                            <div class="card-tags"><span class="mini-tag">Leadership</span><span class="mini-tag">Innovation</span><span class="mini-tag">Entrepreneurship</span></div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="page-block">
+                <h2 class="section-title">TECHNICAL SKILLS</h2>
+                <table class="skills-table">
+                    <tr><th>Programming</th><td><div class="skill-tags"><span class="skill-tag">C/C++</span><span class="skill-tag">Python</span><span class="skill-tag">SQL</span><span class="skill-tag">PLC Ladder Diagram</span><span class="skill-tag">8086 Assembly</span></div></td></tr>
+                    <tr><th>Numerical Analysis</th><td><div class="skill-tags"><span class="skill-tag">MATLAB</span><span class="skill-tag">NumPy</span><span class="skill-tag">Pandas</span><span class="skill-tag">Matplotlib</span><span class="skill-tag">Plotly</span><span class="skill-tag">Microsoft Excel</span></div></td></tr>
+                    <tr><th>Simulation &amp; Design</th><td><div class="skill-tags"><span class="skill-tag">COMSOL Multiphysics</span><span class="skill-tag">MATLAB/Simulink</span><span class="skill-tag">Proteus</span><span class="skill-tag">Microwind</span><span class="skill-tag">AutoCAD Electrical</span></div></td></tr>
+                    <tr><th>Robotics Simulation</th><td><div class="skill-tags"><span class="skill-tag">MuJoCo</span></div></td></tr>
+                    <tr><th>Renewable Energy</th><td><div class="skill-tags"><span class="skill-tag">PVsyst</span><span class="skill-tag">HOMER Pro</span></div></td></tr>
+                    <tr><th>Documentation</th><td><div class="skill-tags"><span class="skill-tag">LaTeX</span><span class="skill-tag">Microsoft Word</span><span class="skill-tag">Microsoft PowerPoint</span></div></td></tr>
+                    <tr><th>Version Control</th><td><div class="skill-tags"><span class="skill-tag">Git</span><span class="skill-tag">GitHub</span></div></td></tr>
+                </table>
+            </section>
+
+        </section>
+
+    </div>
+</div>
+</main>
+
+<footer class="site-footer">
+    <div class="container">
+        <div class="footer-content">
+            <p>&copy; <span id="year">2026</span> Abit Kumar Ghosh</p>
+            <p>Last updated: November 2026</p>
+        </div>
+    </div>
+</footer>
+
+<script src="js/script.js"></script>
+</body>
+</html>
